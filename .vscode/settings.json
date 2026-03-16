@@ -1,0 +1,33 @@
+{
+  "python.defaultInterpreterPath": "backend/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  // Make unused code visually subtle (translucent)
+  "editor.showUnused": true,
+  // Keep ESLint from reintroducing squiggles
+  "eslint.rules.customizations": [
+    {
+      "rule": "@typescript-eslint/no-unused-vars",
+      "severity": "off"
+    }
+  ],
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  "editor.guides.indentation": false,
+  "editor.guides.highlightActiveIndentation": true
+  // "workbench.colorCustomizations": {
+  //   "editorIndentGuide.background": "#00000000",
+  //   "editorIndentGuide.activeBackground": "#00000022"
+  // }
+}
